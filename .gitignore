@@ -1,0 +1,5 @@
+.env
+temp.xlsx
+\myenv
+__pycache__/
+*.pyc
